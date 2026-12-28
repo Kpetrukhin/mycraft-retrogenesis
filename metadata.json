@@ -1,0 +1,5 @@
+{
+  "name": "MyCraft",
+  "description": "Retro 3D voxel sandbox game ported from J2ME MIDlet MyCraft v1.1 to the browser.",
+  "requestFramePermissions": []
+}
